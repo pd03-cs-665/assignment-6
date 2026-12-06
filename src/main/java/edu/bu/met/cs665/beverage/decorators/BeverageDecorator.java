@@ -22,6 +22,14 @@ public abstract class BeverageDecorator implements Beverage {
     }
 
     /**
+     * Getter method for decorated beverage.
+     * @return The target decorated beverage.
+     */
+    public Beverage getDecoratedBeverage() {
+        return decoratedBeverage;
+    }
+
+    /**
      * Beverage getDescription() method. Delegates to decorated beverage.
      * @see edu.bu.met.cs665.beverage.Beverage#getDescription()
      */

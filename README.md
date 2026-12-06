@@ -8,13 +8,13 @@
 
 # Assignment Overview
 
-This assignment examines a previous assignment ([Assignment 1]((https://github.com/pd03-cs-665/assignment-1))) to look for areas of improvement and refactoring.
+This assignment examines a previous assignment ([Assignment 1](https://github.com/pd03-cs-665/assignment-1)) to look for areas of improvement and refactoring.
 
 # GitHub Repository Link
 
 [https://github.com/pd03-cs-665/assignment-6](https://github.com/pd03-cs-665/assignment-6)
 
-# Opportunities for Code Improvmenet
+# Opportunities for Code Improvement
 
 1. **Refactor `Beverage.java` from an Abstract Class to an Interface**
 
@@ -24,11 +24,13 @@ TODO
 
 2. **Refactor `milkLevel` and `sugarLevel` into Decorators**
 
-Previously, the base class `Beverage` kept track of milk and sugar levels via a private integer with getter/setter methods. This did work, as the base class can then add to the final price and update the description, however, this implementation is too coupled to the base class. A better, more maintainble approach is to use the Decorator design pattern.
+Previously, the base class `Beverage` kept track of milk and sugar levels via private integer variables with getter/setter methods. This did work, as the base class can then add to the final price and update the description, however, this implementation is too coupled to the base class. A better, more maintainble approach is to use the Decorator design pattern.
 
 TODO
 
-3. **TODO**
+3. **Enforce `milkLevel` and `sugarLevel` requirements using Factories**
+
+Previously, enforcements that milk and sugar levels cannot be over 3 lives in the base class `Beverage` setter methods. This did work, however, like point 2, this was too coupled to the base class. An alternative approach to separate this business logic from the base class is to use the Factory design pattern.
 
 TODO
 

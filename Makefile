@@ -16,4 +16,3 @@ submit:
 start:
 	@make build
 	mvn exec:java
-	

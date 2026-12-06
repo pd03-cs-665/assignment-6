@@ -1,3 +1,11 @@
+/**
+ * Name: Laya Dang
+ * Course: CS-665 Software Designs & Patterns
+ * Date: 12/08/2026
+ * File Name: Main.java
+ * Description: Entry point to beverage vending machine program.
+ */
+
 package edu.bu.met.cs665;
 
 import edu.bu.met.cs665.beverage.Beverage;
@@ -6,8 +14,9 @@ import edu.bu.met.cs665.beverage.coffee.Coffee;
 import edu.bu.met.cs665.beverage.coffee.Espresso;
 import edu.bu.met.cs665.beverage.coffee.Latte;
 import edu.bu.met.cs665.beverage.coffee.Macchiato;
-import edu.bu.met.cs665.beverage.decorators.MilkDecorator;
-import edu.bu.met.cs665.beverage.decorators.SugarDecorator;
+import edu.bu.met.cs665.beverage.decorators.factories.BeverageDecoratorFactory;
+import edu.bu.met.cs665.beverage.decorators.factories.MilkDecoratorFactory;
+import edu.bu.met.cs665.beverage.decorators.factories.SugarDecoratorFactory;
 import edu.bu.met.cs665.beverage.tea.BlackTea;
 import edu.bu.met.cs665.beverage.tea.GreenTea;
 import edu.bu.met.cs665.beverage.tea.Tea;
@@ -119,12 +128,14 @@ public class Main {
         System.out.print("How much sugar would you like? (0-3): ");
         int sugarLevel = getLevel();
 
+        BeverageDecoratorFactory milkFactory = new MilkDecoratorFactory();
         for (int m = 0; m < milkLevel; m++) {
-            beverage = new MilkDecorator(beverage);
+            beverage = milkFactory.createDecorator(beverage);
         }
 
+        BeverageDecoratorFactory sugarFactory = new SugarDecoratorFactory();
         for (int s = 0; s < sugarLevel; s++) {
-            beverage = new SugarDecorator(beverage);
+            beverage = sugarFactory.createDecorator(beverage);
         }
 
         System.out.println();
@@ -200,7 +211,6 @@ public class Main {
      * the beverage vending machine.
      */
     public static void main(String[] args) {
-
         while (true) {
             System.out.println();
             System.out.println(
