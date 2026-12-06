@@ -16,9 +16,9 @@ This assignment examines a previous assignment (Assignment 1) to look for areas 
 
 # Opportunities for Code Improvmenet
 
-1. **TODO**
+1. **Refactor `Beverage.java` from an Abstract Class to an Interface**
 
-TODO
+The idea of having both coffee and tea share a "beverage" base is better fit for an interface relationship rather than an abstract base class. The shared `Beverage` reference should be defining a contract for what a beverage can do, rather than what it is.
 
 2. **TODO**
 

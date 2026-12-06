@@ -10,7 +10,7 @@ package edu.bu.met.cs665.beverage.coffee;
 
 import edu.bu.met.cs665.beverage.Beverage;
 
-public abstract class Coffee extends Beverage {
+public abstract class Coffee implements Beverage {
 
     /**
      * Prints coffee brewing event.

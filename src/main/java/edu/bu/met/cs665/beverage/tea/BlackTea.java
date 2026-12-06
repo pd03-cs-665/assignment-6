@@ -9,20 +9,19 @@
 package edu.bu.met.cs665.beverage.tea;
 
 public class BlackTea extends Tea {
-
-    /**
-     * Initialize a BlackTea instance with base cost.
-     */
-    public BlackTea() {
-        setCost(2.00);
-    }
-
     /**
      * Gets BlackTea string representation.
      * @see edu.bu.met.cs665.beverage.Beverage#getDescription()
      */
-    @Override
     public String getDescription() {
         return "Black Tea";
+    }
+
+    /**
+     * Gets BlackTea price.
+     * @see edu.bu.met.cs665.beverage.Beverage#getPrice()
+     */
+    public double getPrice() {
+        return 2.00;
     }
 }

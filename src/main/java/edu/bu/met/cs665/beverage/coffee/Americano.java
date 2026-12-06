@@ -9,20 +9,19 @@
 package edu.bu.met.cs665.beverage.coffee;
 
 public class Americano extends Coffee {
-
-    /**
-     * Initialize an Americano instance with base cost.
-     */
-    public Americano() {
-        setCost(1.25);
-    }
-
     /**
      * Gets Americano string representation.
      * @see edu.bu.met.cs665.beverage.Beverage#getDescription()
      */
-    @Override
     public String getDescription() {
         return "Americano";
+    }
+
+    /**
+     * Gets Americano cost.
+     * @see edu.bu.met.cs665.beverage.Beverage#getPrice()
+     */
+    public double getPrice() {
+        return 1.25;
     }
 }

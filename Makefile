@@ -1,5 +1,3 @@
-# Base commands for assignments
-
 build:
 	mvn clean compile
 
@@ -18,3 +16,4 @@ submit:
 start:
 	@make build
 	mvn exec:java
+	

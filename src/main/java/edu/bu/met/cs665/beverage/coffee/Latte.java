@@ -9,20 +9,19 @@
 package edu.bu.met.cs665.beverage.coffee;
 
 public class Latte extends Coffee {
-
-    /**
-     * Initalize a Latte instance with base cost.
-     */
-    public Latte() {
-        setCost(2.00);
-    }
-
     /**
      * Gets Latte string representation.
      * @see edu.bu.met.cs665.beverage.Beverage#getDescription()
      */
-    @Override
     public String getDescription() {
         return "Latte";
+    }
+
+    /**
+     * Gets Latte cost.
+     * @see edu.bu.met.cs665.beverage.Beverage#getPrice()
+     */
+    public double getPrice() {
+        return 2.00;
     }
 }

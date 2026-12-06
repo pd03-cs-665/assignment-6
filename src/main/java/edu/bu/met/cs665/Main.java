@@ -117,15 +117,15 @@ public class Main {
         System.out.print("How much sugar would you like? (0-3): ");
         int sugarLevel = getLevel();
 
-        beverage.setMilkLevel(milkLevel);
-        beverage.setSugarLevel(sugarLevel);
+        // beverage.setMilkLevel(milkLevel);
+        // beverage.setSugarLevel(sugarLevel);
 
         System.out.println();
         System.out.println(ANSI_BOLD + "--- Your Receipt ---" + ANSI_RESET);
         System.out.println("1 " + beverage.getDescription());
-        System.out.println("    " + beverage.getMilkLevel() + "x Milk");
-        System.out.println("    " + beverage.getSugarLevel() + "x Sugar");
-        System.out.printf("Subtotal     $%.2f%n", beverage.getCost());
+        // System.out.println("    " + beverage.getMilkLevel() + "x Milk");
+        // System.out.println("    " + beverage.getSugarLevel() + "x Sugar");
+        // System.out.printf("Subtotal     $%.2f%n", beverage.getCost());
         System.out.println(ANSI_BOLD + "--------------------" + ANSI_RESET);
         System.out.println();
 

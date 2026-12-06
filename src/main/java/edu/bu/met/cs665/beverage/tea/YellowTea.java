@@ -11,18 +11,19 @@ package edu.bu.met.cs665.beverage.tea;
 public class YellowTea extends Tea {
 
     /**
-     * Initialize a YellowTea instance with base cost.
-     */
-    public YellowTea() {
-        setCost(2.00);
-    }
-
-    /**
      * Gets YellowTea string representation.
      * @see edu.bu.met.cs665.beverage.Beverage#getDescription()
      */
     @Override
     public String getDescription() {
         return "Yellow Tea";
+    }
+
+    /**
+     * Gets YellowTea cost.
+     * @see edu.bu.met.cs665.beverage.Beverage#getPrice()
+     */
+    public double getPrice() {
+        return 2.00;
     }
 }

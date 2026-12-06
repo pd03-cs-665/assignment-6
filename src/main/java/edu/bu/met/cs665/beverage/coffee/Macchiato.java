@@ -9,20 +9,19 @@
 package edu.bu.met.cs665.beverage.coffee;
 
 public class Macchiato extends Coffee {
-
-    /**
-     * Initalize a Macchiato instance with base cost.
-     */
-    public Macchiato() {
-        setCost(2.50);
-    }
-
     /**
      * Gets Macchiato string representation.
      * @see edu.bu.met.cs665.beverage.Beverage#getDescription()
      */
-    @Override
     public String getDescription() {
         return "Macchiato";
+    }
+
+    /**
+     * Gets Americano cost.
+     * @see edu.bu.met.cs665.beverage.Beverage#getPrice()
+     */
+    public double getPrice() {
+        return 2.50;
     }
 }

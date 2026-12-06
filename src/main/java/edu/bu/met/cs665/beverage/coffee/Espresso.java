@@ -9,20 +9,19 @@
 package edu.bu.met.cs665.beverage.coffee;
 
 public class Espresso extends Coffee {
-
-    /**
-     * Initialize an Espresso with base cost.
-     */
-    public Espresso() {
-        setCost(1.00);
-    }
-
     /**
      * Gets Espresso string representation.
      * @see edu.bu.met.cs665.beverage.Beverage#getDescription()
      */
-    @Override
     public String getDescription() {
         return "Espresso";
+    }
+
+    /**
+     * Gets Espresso cost.
+     * @see edu.bu.met.cs665.beverage.Beverage#getPrice()
+     */
+    public double getPrice() {
+        return 1.00;
     }
 }
