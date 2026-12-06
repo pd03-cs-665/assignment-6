@@ -8,7 +8,7 @@
 
 # Assignment Overview
 
-This assignment examines a previous assignment (Assignment 1) to look for areas of improvement and refactoring.
+This assignment examines a previous assignment ([Assignment 1]((https://github.com/pd03-cs-665/assignment-1))) to look for areas of improvement and refactoring.
 
 # GitHub Repository Link
 
@@ -20,7 +20,11 @@ This assignment examines a previous assignment (Assignment 1) to look for areas 
 
 The idea of having both coffee and tea share a "beverage" base is better fit for an interface relationship rather than an abstract base class. The shared `Beverage` reference should be defining a contract for what a beverage can do, rather than what it is.
 
-2. **TODO**
+TODO
+
+2. **Refactor `milkLevel` and `sugarLevel` into Decorators**
+
+Previously, the base class `Beverage` kept track of milk and sugar levels via a private integer with getter/setter methods. This did work, as the base class can then add to the final price and update the description, however, this implementation is too coupled to the base class. A better, more maintainble approach is to use the Decorator design pattern.
 
 TODO
 

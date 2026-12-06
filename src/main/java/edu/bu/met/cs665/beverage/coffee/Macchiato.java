@@ -13,6 +13,7 @@ public class Macchiato extends Coffee {
      * Gets Macchiato string representation.
      * @see edu.bu.met.cs665.beverage.Beverage#getDescription()
      */
+    @Override
     public String getDescription() {
         return "Macchiato";
     }
@@ -21,6 +22,7 @@ public class Macchiato extends Coffee {
      * Gets Americano cost.
      * @see edu.bu.met.cs665.beverage.Beverage#getPrice()
      */
+    @Override
     public double getPrice() {
         return 2.50;
     }

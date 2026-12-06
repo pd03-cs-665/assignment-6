@@ -13,6 +13,7 @@ public class Espresso extends Coffee {
      * Gets Espresso string representation.
      * @see edu.bu.met.cs665.beverage.Beverage#getDescription()
      */
+    @Override
     public String getDescription() {
         return "Espresso";
     }

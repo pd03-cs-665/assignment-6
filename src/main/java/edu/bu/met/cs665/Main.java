@@ -6,6 +6,8 @@ import edu.bu.met.cs665.beverage.coffee.Coffee;
 import edu.bu.met.cs665.beverage.coffee.Espresso;
 import edu.bu.met.cs665.beverage.coffee.Latte;
 import edu.bu.met.cs665.beverage.coffee.Macchiato;
+import edu.bu.met.cs665.beverage.decorators.MilkDecorator;
+import edu.bu.met.cs665.beverage.decorators.SugarDecorator;
 import edu.bu.met.cs665.beverage.tea.BlackTea;
 import edu.bu.met.cs665.beverage.tea.GreenTea;
 import edu.bu.met.cs665.beverage.tea.Tea;
@@ -117,15 +119,20 @@ public class Main {
         System.out.print("How much sugar would you like? (0-3): ");
         int sugarLevel = getLevel();
 
-        // beverage.setMilkLevel(milkLevel);
-        // beverage.setSugarLevel(sugarLevel);
+        for (int m = 0; m < milkLevel; m++) {
+            beverage = new MilkDecorator(beverage);
+        }
+
+        for (int s = 0; s < sugarLevel; s++) {
+            beverage = new SugarDecorator(beverage);
+        }
 
         System.out.println();
         System.out.println(ANSI_BOLD + "--- Your Receipt ---" + ANSI_RESET);
         System.out.println("1 " + beverage.getDescription());
-        // System.out.println("    " + beverage.getMilkLevel() + "x Milk");
-        // System.out.println("    " + beverage.getSugarLevel() + "x Sugar");
-        // System.out.printf("Subtotal     $%.2f%n", beverage.getCost());
+        System.out.println("    " + milkLevel + "x Milk");
+        System.out.println("    " + sugarLevel + "x Sugar");
+        System.out.printf("Subtotal     $%.2f%n", beverage.getPrice());
         System.out.println(ANSI_BOLD + "--------------------" + ANSI_RESET);
         System.out.println();
 

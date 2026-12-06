@@ -23,6 +23,7 @@ public class YellowTea extends Tea {
      * Gets YellowTea cost.
      * @see edu.bu.met.cs665.beverage.Beverage#getPrice()
      */
+    @Override
     public double getPrice() {
         return 2.00;
     }

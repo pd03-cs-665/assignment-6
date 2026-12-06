@@ -13,6 +13,7 @@ public class BlackTea extends Tea {
      * Gets BlackTea string representation.
      * @see edu.bu.met.cs665.beverage.Beverage#getDescription()
      */
+    @Override
     public String getDescription() {
         return "Black Tea";
     }
@@ -21,6 +22,7 @@ public class BlackTea extends Tea {
      * Gets BlackTea price.
      * @see edu.bu.met.cs665.beverage.Beverage#getPrice()
      */
+    @Override
     public double getPrice() {
         return 2.00;
     }

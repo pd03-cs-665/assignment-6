@@ -13,6 +13,7 @@ public class Latte extends Coffee {
      * Gets Latte string representation.
      * @see edu.bu.met.cs665.beverage.Beverage#getDescription()
      */
+    @Override
     public String getDescription() {
         return "Latte";
     }
@@ -21,6 +22,7 @@ public class Latte extends Coffee {
      * Gets Latte cost.
      * @see edu.bu.met.cs665.beverage.Beverage#getPrice()
      */
+    @Override
     public double getPrice() {
         return 2.00;
     }

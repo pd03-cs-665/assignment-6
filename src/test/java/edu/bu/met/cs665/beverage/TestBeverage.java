@@ -3,9 +3,10 @@ package edu.bu.met.cs665.beverage;
 import static org.junit.Assert.assertEquals;
 
 import org.junit.Test;
-import org.junit.Ignore;
 
 import edu.bu.met.cs665.beverage.coffee.Coffee;
+import edu.bu.met.cs665.beverage.decorators.MilkDecorator;
+import edu.bu.met.cs665.beverage.decorators.SugarDecorator;
 
 public class TestBeverage {
     public TestBeverage() {};
@@ -28,47 +29,32 @@ public class TestBeverage {
     }
 
     @Test
-    @Ignore("TODO decorators")
-    public void testGetPriceMilkSuccess() {
-        MockCoffeeBeverage MockCoffeeBeverage = new MockCoffeeBeverage();
-        // MockCoffeeBeverage.setMilkLevel(3);
-        double expectedCost = 1200 + (3*0.5);
-        assertEquals(expectedCost, MockCoffeeBeverage.getPrice(), 0.001);
-    }
-
-    @Test
-    @Ignore("TODO decorators")
-    public void testSetMilkLevelSuccess() {
-        MockCoffeeBeverage MockCoffeeBeverage = new MockCoffeeBeverage();
-        // MockCoffeeBeverage.setMilkLevel(2);
-        // assertEquals(2, MockCoffeeBeverage.getMilkLevel());
-    }
-
-    @Test(expected=IllegalArgumentException.class)
-    @Ignore("TODO decorators")
-    public void testSetMilkLevelFail() {
-        MockCoffeeBeverage MockCoffeeBeverage = new MockCoffeeBeverage();
-        // MockCoffeeBeverage.setMilkLevel(10);
-    }
-
-    @Test
-    @Ignore("TODO decorators")
-    public void testSetSugarLevelSuccess() {
-        MockCoffeeBeverage MockCoffeeBeverage = new MockCoffeeBeverage();
-        // MockCoffeeBeverage.setSugarLevel(2);
-        // assertEquals(2, MockCoffeeBeverage.getSugarLevel());
-    }
-
-    @Test(expected=IllegalArgumentException.class)
-    @Ignore("TODO decorators")
-    public void testSetSugarLevelFail() {
-        MockCoffeeBeverage MockCoffeeBeverage = new MockCoffeeBeverage();
-        // MockCoffeeBeverage.setSugarLevel(10);
-    }
-
-    @Test
-    public void testGetDescriptionSuccess() {
+    public void testGetDescriptionBaseSuccess() {
         MockCoffeeBeverage MockCoffeeBeverage = new MockCoffeeBeverage();
         assertEquals(MockCoffeeBeverage.getDescription(), "Mock Beverage");
+    }
+
+    @Test
+    public void testAddMilkSuccess() {
+        Beverage MockCoffeeBeverage = new MockCoffeeBeverage();
+        int milkLevel = 3;
+        for (int m = 0; m < milkLevel; m++) {
+            MockCoffeeBeverage = new MilkDecorator(MockCoffeeBeverage);
+        }
+        double expectedCost = 1200 + (3*0.5);
+        assertEquals(expectedCost, MockCoffeeBeverage.getPrice(), 0.001);
+        assertEquals(MockCoffeeBeverage.getDescription(), "Mock Beverage (with Milk)");
+    }
+
+    @Test
+    public void testGetPriceSugarSuccess() {
+        Beverage MockCoffeeBeverage = new MockCoffeeBeverage();
+        int sugarLevel = 3;
+        for (int m = 0; m < sugarLevel; m++) {
+            MockCoffeeBeverage = new SugarDecorator(MockCoffeeBeverage);
+        }
+        double expectedCost = 1200 + (3*0.5);
+        assertEquals(expectedCost, MockCoffeeBeverage.getPrice(), 0.001);
+        assertEquals(MockCoffeeBeverage.getDescription(), "Mock Beverage (with Sugar)");
     }
 }

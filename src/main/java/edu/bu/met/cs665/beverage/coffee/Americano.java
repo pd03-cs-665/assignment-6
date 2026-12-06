@@ -13,6 +13,7 @@ public class Americano extends Coffee {
      * Gets Americano string representation.
      * @see edu.bu.met.cs665.beverage.Beverage#getDescription()
      */
+    @Override
     public String getDescription() {
         return "Americano";
     }
@@ -21,6 +22,7 @@ public class Americano extends Coffee {
      * Gets Americano cost.
      * @see edu.bu.met.cs665.beverage.Beverage#getPrice()
      */
+    @Override
     public double getPrice() {
         return 1.25;
     }
